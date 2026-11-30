@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T23:45:02.0564909Z",
+  "generated_at": "2026-11-30T00:00:15.6683122Z",
   "rooms": {
     "accounts": {
       "current_name": "accounts@conserveitiot.com",
-      "date": "Today is Sunday 29 November 2026",
+      "date": "Today is Monday 30 November 2026",
       "next_name": "Nothing further today (for now)",
       "next_time": "",
       "status": "BOOKED",
@@ -11,7 +11,7 @@
     },
     "zach": {
       "current_name": "Nobody",
-      "date": "Today is Sunday 29 November 2026",
+      "date": "Today is Monday 30 November 2026",
       "next_name": "Anthony Guiragossian",
       "next_time": "2:00 PM - 3:00 PM",
       "status": "FREE",
