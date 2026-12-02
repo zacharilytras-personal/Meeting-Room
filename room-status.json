@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:45:02.2834383Z",
+  "generated_at": "2026-12-02T02:00:06.4368148Z",
   "rooms": {
     "accounts": {
       "current_name": "accounts@conserveitiot.com",
@@ -10,12 +10,12 @@
       "until": "tomorrow"
     },
     "zach": {
-      "current_name": "Zachari Lytras",
+      "current_name": "Nobody",
       "date": "Today is Wednesday 02 December 2026",
       "next_name": "Zachari Lytras",
       "next_time": "1:30 PM - 3:00 PM",
-      "status": "BOOKED",
-      "until": "1:00 PM"
+      "status": "FREE",
+      "until": "1:30 PM"
     }
   }
 }
