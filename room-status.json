@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T23:45:01.6630195Z",
+  "generated_at": "2026-12-04T00:00:09.7669363Z",
   "rooms": {
     "accounts": {
       "current_name": "Nobody",
-      "date": "Today is Thursday 03 December 2026",
+      "date": "Today is Friday 04 December 2026",
       "next_name": "Free until tomorrow",
       "next_time": "",
       "status": "FREE",
@@ -11,7 +11,7 @@
     },
     "zach": {
       "current_name": "Nobody",
-      "date": "Today is Thursday 03 December 2026",
+      "date": "Today is Friday 04 December 2026",
       "next_name": "Zachari Lytras",
       "next_time": "12:00 PM - 1:00 PM",
       "status": "FREE",
