@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:45:01.3050014Z",
+  "generated_at": "2026-12-08T23:00:06.9087225Z",
   "rooms": {
     "accounts": {
       "current_name": "Nobody",
@@ -10,12 +10,12 @@
       "until": "tomorrow"
     },
     "zach": {
-      "current_name": "Nobody",
+      "current_name": "dnair@daikin.com.au",
       "date": "Today is Tuesday 08 December 2026",
-      "next_name": "dnair@daikin.com.au",
-      "next_time": "10:00 AM - 11:00 AM",
-      "status": "FREE",
-      "until": "10:00 AM"
+      "next_name": "Zachari Lytras",
+      "next_time": "1:00 PM - 4:00 PM",
+      "status": "BOOKED",
+      "until": "11:00 AM"
     }
   }
 }
