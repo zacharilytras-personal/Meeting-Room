@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-08T05:45:02.0911401Z",
+  "generated_at": "2026-12-08T20:00:18.9322676Z",
   "rooms": {
     "accounts": {
-      "current_name": "accounts@conserveitiot.com",
+      "current_name": "Nobody",
       "date": "Today is Tuesday 08 December 2026",
-      "next_name": "Nothing further today (for now)",
+      "next_name": "Free until tomorrow",
       "next_time": "",
-      "status": "BOOKED",
+      "status": "FREE",
       "until": "tomorrow"
     },
     "zach": {
-      "current_name": "Zachari Lytras",
+      "current_name": "Nobody",
       "date": "Today is Tuesday 08 December 2026",
-      "next_name": "Nothing further today (for now)",
-      "next_time": "",
-      "status": "BOOKED",
-      "until": "tomorrow"
+      "next_name": "dnair@daikin.com.au",
+      "next_time": "10:00 AM - 11:00 AM",
+      "status": "FREE",
+      "until": "10:00 AM"
     }
   }
 }
