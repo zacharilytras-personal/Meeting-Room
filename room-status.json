@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:15:02.4845664Z",
+  "generated_at": "2026-12-11T05:30:02.2753712Z",
   "rooms": {
     "accounts": {
       "current_name": "Zachari Lytras",
@@ -12,10 +12,10 @@
     "zach": {
       "current_name": "Zachari Lytras",
       "date": "Today is Friday 11 December 2026",
-      "next_name": "Zachari Lytras",
-      "next_time": "4:30 PM - 9:00 PM",
+      "next_name": "Nothing further today (for now)",
+      "next_time": "",
       "status": "BOOKED",
-      "until": "4:30 PM"
+      "until": "9:00 PM"
     }
   }
 }
