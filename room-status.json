@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:45:01.5155644Z",
+  "generated_at": "2026-12-15T01:00:03.3434503Z",
   "rooms": {
     "accounts": {
       "current_name": "accounts@conserveitiot.com",
@@ -15,7 +15,7 @@
       "next_name": "Anthony Guiragossian",
       "next_time": "12:30 PM - 2:00 PM",
       "status": "BOOKED",
-      "until": "tomorrow"
+      "until": "1:00 PM"
     }
   }
 }
