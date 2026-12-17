@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:45:02.1580075Z",
+  "generated_at": "2026-12-17T03:00:05.2174267Z",
   "rooms": {
     "accounts": {
       "current_name": "accounts@conserveitiot.com",
@@ -10,12 +10,12 @@
       "until": "tomorrow"
     },
     "zach": {
-      "current_name": "Nobody",
+      "current_name": "dnair@daikin.com.au",
       "date": "Today is Thursday 17 December 2026",
       "next_name": "Anthony Guiragossian",
       "next_time": "3:30 PM - 4:00 PM",
-      "status": "FREE",
-      "until": "3:30 PM"
+      "status": "BOOKED",
+      "until": "2:30 PM"
     }
   }
 }
