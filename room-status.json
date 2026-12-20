@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-18T05:45:01.4925369Z",
+  "generated_at": "2026-12-20T20:00:33.5464211Z",
   "rooms": {
     "accounts": {
-      "current_name": "accounts@conserveitiot.com",
-      "date": "Today is Friday 18 December 2026",
-      "next_name": "Nothing further today (for now)",
+      "current_name": "Nobody",
+      "date": "Today is Sunday 20 December 2026",
+      "next_name": "Free until tomorrow",
       "next_time": "",
-      "status": "BOOKED",
+      "status": "FREE",
       "until": "tomorrow"
     },
     "zach": {
-      "current_name": "Zachari Lytras",
-      "date": "Today is Friday 18 December 2026",
-      "next_name": "Nothing further today (for now)",
-      "next_time": "",
-      "status": "BOOKED",
-      "until": "tomorrow"
+      "current_name": "Nobody",
+      "date": "Today is Sunday 20 December 2026",
+      "next_name": "Anthony Guiragossian",
+      "next_time": "9:00 AM - 10:00 AM",
+      "status": "FREE",
+      "until": "9:00 AM"
     }
   }
 }
