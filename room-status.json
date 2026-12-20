@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:15:02.8927582Z",
+  "generated_at": "2026-12-20T23:30:05.3830717Z",
   "rooms": {
     "accounts": {
       "current_name": "Nobody",
@@ -10,12 +10,12 @@
       "until": "tomorrow"
     },
     "zach": {
-      "current_name": "Nobody",
+      "current_name": "Anthony Guiragossian",
       "date": "Today is Sunday 20 December 2026",
-      "next_name": "Anthony Guiragossian",
-      "next_time": "10:30 AM - 11:30 AM",
-      "status": "FREE",
-      "until": "10:30 AM"
+      "next_name": "Zachari Lytras",
+      "next_time": "12:00 PM - 1:00 PM",
+      "status": "BOOKED",
+      "until": "11:30 AM"
     }
   }
 }
